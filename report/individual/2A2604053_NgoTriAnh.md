@@ -1,8 +1,8 @@
-# Báo cáo Day 13 — Ngô Trí Anh, 2A202604053
+# Báo cáo Day 13 — Ngô Trí Anh, 2A2604053
 
 ## 1. Kết luận trước
 
-Task **D13-2A202604053**, CVAT local trên Windows qua WSL Ubuntu-24.04. Image đang dùng ở lần cấu hình gần nhất là v2.74.1; phiên bản trong About và tên trình duyệt chưa được ghi nhận. Tôi tự vẽ các cuboid; AI hỗ trợ tổng hợp báo cáo theo xác nhận được phép sử dụng AI.
+Task **D13-2A2604053**, CVAT local trên Windows qua WSL Ubuntu-24.04. Image đang dùng ở lần cấu hình gần nhất là v2.74.1; phiên bản trong About và tên trình duyệt chưa được ghi nhận. Tôi tự vẽ các cuboid; AI hỗ trợ tổng hợp báo cáo theo xác nhận được phép sử dụng AI.
 
 | Frame  | Số hộp | Frame  | Số hộp |
 | ------ | -------: | ------ | -------: |
@@ -65,7 +65,7 @@ Tám frame lướt được tổng hợp từ nhãn; chưa có ảnh top lưu đ
 
 ## 5. Số từ cuboid của tôi (Bước 5)
 
-Nguồn: `submission/D13-2A202604053-bangA.csv` và `submission/D13-2A202604053-tukiem.csv`. Khoảng cách/kích thước tính bằng mét. r tính từ x, y, z đã làm tròn trong CSV.
+Nguồn: `submission/D13-2A2604053-bangA.csv` và `submission/D13-2A2604053-tukiem.csv`. Khoảng cách/kích thước tính bằng mét. r tính từ x, y, z đã làm tròn trong CSV.
 
 | Frame/idx/class |       z |     h | z − h/2 | dist_m |      r |     yaw | Nhận xét                                                                            |
 | --------------- | ------: | ----: | -------: | -----: | -----: | ------: | ------------------------------------------------------------------------------------- |
