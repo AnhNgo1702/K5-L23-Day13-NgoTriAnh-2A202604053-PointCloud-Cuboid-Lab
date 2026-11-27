@@ -8,7 +8,6 @@ calib.json
 *.bin
 *.pcd
 *.ply
-*.zip
 *.7z
 *.rar
 *.tar
